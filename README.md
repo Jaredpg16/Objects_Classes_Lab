@@ -1,24 +1,24 @@
-# Book Class (Example)
+# BankAccount Class
 
-A C++ class for representing a book in a library system.
+A C++ class for a banking system
 
 ## Data Dictionary
 
-| Attribute     | Data Type     | Description                    |
-|---------------|---------------|--------------------------------|
-| `title`       | `std::string` | The book's title.              |
-| `author`      | `std::string` | The book's author.             |
-| `isbn`        | `std::string` | Unique ISBN identifier.        |
-| `isAvailable` | `bool`        | If the book is available.      |
+| Attribute           | Data Type     | Description                                       |
+|---------------------|---------------|---------------------------------------------------|
+| `accountNumber`     | `std::string` | a unique identifier for the person's bank account |
+| `accountHolderName` | `std::string` | The full name of the person's account             |
+| `balance`           | `double`      | the current balance                               |
 
 ## Methods List
 
-| Method Signature             | Return Type   | Description               |
-|------------------------------|---------------|---------------------------|
-| `Book()`                     | (Constructor) | Default constructor.      |
-| `Book(title, author, isbn)`  | (Constructor) | Parameterized constructor.|
-| `getTitle() const`           | `std::string` | Gets the book's title.    |
-| `getAuthor() const`          | `std::string` | Gets the book's author.   |
-| `isAvailable() const`        | `bool`        | Checks if available.      |
-| `checkOut()`                 | `void`        | Checks out the book.      |
-| `returnBook()`               | `void`        | Returns the book.         |
+| Method Signature                                                        | Return Type   | Description                      |
+|-------------------------------------------------------------------------|---------------|----------------------------------|
+| `BankAccount()`                                                         | (Constructor) | Default constructor.             |
+| `BankAccount(std::string accNum, std::string accName, double startBal)` | (Constructor) | Parameterized constructor.       |
+| `getAccountNumber() const`                                              | `std::string` | Gets the account number.         |
+| `getAccountHolderName() const`                                          | `std::string` | Gets the account holder name.    |
+| `getBalance() const`                                                    | `double`      | Gets the current balance.        |
+| `setAccountHolderName(newName)`                                         | `void`        | Updates the account holder name. |
+| `deposit(amount)`                                                       | `void`        | Deposits to the account balance. |
+| `withdraw(amount)`                                                      | `void`        | Removes funds.                   |
